@@ -1,4 +1,5 @@
 This file includes the way to set up a simple list( specifically contains integer-type variable) using one head pointer pointing to the newest element in the list
+
 And there are some basic functions working with list in this file, including:
 
 
